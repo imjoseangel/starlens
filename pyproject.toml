@@ -28,7 +28,7 @@ dependencies = [
     "Pillow>=10.0",
     "gradio>=6.15.1",
     "timezonefinder>=6.0",
-    "geopy>=2.4",
+    "geopy>=2.5.0",
 ]
 
 [project.optional-dependencies]
